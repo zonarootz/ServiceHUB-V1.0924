@@ -1,0 +1,45 @@
+# Backup files
+/backups/*.sql
+
+# Security files (keep structure but ignore sensitive logs)
+security/logs/*.log
+security/tracking/*.json
+security/protection/*.dat
+/backups/*.zip
+
+# Log files
+/logs/*.log
+security/logs/*.log
+
+# License files
+license/license.key
+license/keys/*.key
+license/logs/*.log
+
+# Temporary files
+/temp/*
+!/temp/.gitkeep
+
+# Environment files
+.env
+.env.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node modules (if any)
+node_modules/
+
+# Composer (if any)
+vendor/
+
+# Upload files (keep structure but ignore content)
+/uploads/*
+!/uploads/.gitkeep
